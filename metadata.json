@@ -1,0 +1,7 @@
+{
+  "name": "Portfolio Website",
+  "description": "Portfolio of Sachit Juneja, a UWaterloo AMATH + CO + CS student specializing in Machine Learning and Optimization.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
